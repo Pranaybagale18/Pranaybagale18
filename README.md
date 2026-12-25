@@ -11,10 +11,10 @@
   <a href="https://github.com/Pranaybagale18"><img src="https://img.shields.io/badge/GitHub-Pranay%20Bagale-7928CA?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <img src="https://img.shields.io/badge/Student-AI%20%26%20ML-FF0080?style=for-the-badge&logo=academia&logoColor=white" alt="AI and ML Student"/>
   <img src="https://img.shields.io/badge/Status-Always%20Learning-00B8A9?style=for-the-badge&logo=bookstack&logoColor=white" alt="Always Learning"/>
-  <img src="https://komarev.com/ghpvc/?username=Pranaybagale18&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
+  <!-- <img src="https://komarev.com/ghpvc/?username=Pranaybagale18&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/> -->
 </p>
  
-<!-- <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FF0080,50:7928CA,100:00F5D4" width="100%" alt=""/> -->
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FF0080,50:7928CA,100:00F5D4" width="100%" alt=""/>
  
 ## 👋 About Me
  
