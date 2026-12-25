@@ -14,7 +14,7 @@
   <img src="https://komarev.com/ghpvc/?username=Pranaybagale18&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
  
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FF0080,50:7928CA,100:00F5D4" width="100%" alt=""/>
+<!-- <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FF0080,50:7928CA,100:00F5D4" width="100%" alt=""/> -->
  
 ## 👋 About Me
  
