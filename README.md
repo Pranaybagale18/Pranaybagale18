@@ -3,11 +3,11 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=220&section=header&text=Pranay%20Bagale&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Student%20%7C%20Aspiring%20Developer&descAlignY=60&descSize=17"
+    src="https://capsule-render.vercel.app/api?type=waving&color=70A5FD&height=200&section=header&text=Pranay%20Bagale&fontSize=45&fontColor=ffffff"
     width="100%"
-    alt="Pranay Bagale - AI and ML Student"
+    alt="Pranay Bagale"
   />
-  <h1>Hello, I am Pranay</h1>
+</p>
 </p>
 
 <!-- ================= TYPING INTRO ================= -->
