@@ -7,6 +7,7 @@
     width="100%"
     alt="Pranay Bagale - AI and ML Student"
   />
+  <h1>Hello, I am Pranay</h1>
 </p>
 
 <!-- ================= TYPING INTRO ================= -->
