@@ -1,6 +1,6 @@
 <!-- ================= HEADER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:FF0080,35:7928CA,70:2563EB,100:00F5D4&text=Pranay%20Bagale&fontSize=64&fontColor=ffffff&stroke=00F5D4&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=AI%20%26%20ML%20Student%20%E2%80%A2%20Aspiring%20Developer&descSize=20&descAlignY=68" width="100%" alt="Pranay Bagale - AI and ML Student"/>
+  <img src="./header.svg" width="100%" alt="Pranay Bagale - AI and ML Student"/>
 </p>
  
 <p align="center">
